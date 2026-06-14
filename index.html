@@ -1,35 +1,108 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Devin</title>
-    <link rel="icon" href="/assets/logo.jpg" type="image/jpg">
-    <link rel="stylesheet" href="/css/style.css">
-    <script src="/js/jquery.js"></script>
-    <script src="/js/script.js"></script>
-  </head>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="apple-mobile-web-app-title" content="Vinn Development">
+		<meta name="application-name" content="Vinn Development">
+		<meta name="msapplication-TileColor" content="#5865f2">
+		<meta name="theme-color" content="#5865f2">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Vinn Dev</title>
+		<meta
+			name="description"
+			content="Welcome to my pages. I'm a indonesian half time developer who enjoys creating discord bot, websites and server systems." />
 
-  <body>
-    <h1>Hello, I'm Devin</h1>
-    <p>There is nothing in here yet but... soon there will be!</p>
-  <div class="cleanslate w24tz-current-time w24tz-middle" style="display: inline-block !important; visibility: hidden !important; min-width:300px !important; min-height:145px !important;"><p><a href="//24timezones.com/"+id='loc'+"/time" style="text-decoration: none" class="clock24" id="tz24-1632375445-c1108-eyJob3VydHlwZSI6MTIsInNob3dkYXRlIjoiMSIsInNob3dzZWNvbmRzIjoiMSIsImNvbnRhaW5lcl9pZCI6ImNsb2NrX2Jsb2NrX2NiNjE0YzEyOTU4ZGZkYSIsInR5cGUiOiJkYiIsImxhbmciOiJlbiJ9" title="time at "+id='loc' target="_blank" rel="nofollow"><p id='loc'></p></a></p><div id="clock_block_cb614c12958dfda"></div></div>
-<script type="text/javascript" src="//w.24timezones.com/l.js" async></script>
-<br>
-<br>
-<center>
-  <table>
-	  <tr><td style="text-align: center;"><canvas id="canvas_tt614c13aa1ad40" width="175" height="175"></canvas></td></tr>
-    <tr><td style="text-align: center; font-weight: bold"><a href="//24timezones.com/"+id='loc'+"/time" style="text-decoration: none" class="clock24" id="tz24-1632375722-c1108-eyJzaXplIjoiMTc1IiwiYmdjb2xvciI6IjAwMDAwMCIsImxhbmciOiJlbiIsInR5cGUiOiJhIiwiY2FudmFzX2lkIjoiY2FudmFzX3R0NjE0YzEzYWExYWQ0MCJ9" title="time at "+id='loc' target="_blank" rel="nofollow"><p id='loc'></p></a></td></tr>
-  </table>
-  <h4>Your TimeZone:</h4><p id ='realLoc'></p>
-</center>
-<script type="text/javascript" src="//w.24timezones.com/l.js" async></script>
-<script>
-	const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-	document.getElementById('loc').innerHTML = tz.split('/')[1];
-	document.getElementById('realLoc').innerHTML = "[ "+tz+" ]";
-</script>
-  </body>
+		<meta property="og:title" content="Vinn Dev" />
+		<meta
+			property="og:description"
+			content="Welcome to my pages. I'm a indonesian half time developer who enjoys creating discord bot, websites and server systems."
+		/>
+		<meta property="og:image" content="https://avatars.githubusercontent.com/u/59814852" />
+		<link rel="icon" href="https://avatars.githubusercontent.com/u/59814852" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/fontawesome.min.css" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+		<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway" />
+	</head>
+<style>
+body,
+h1 {
+	font-family: "Raleway", sans-serif
+}
+body, html {
+	height: 100%
+}
+.bgimg {
+	background-image: linear-gradient( 333deg, rgba(34, 193, 195, 1) 0%, rgba(224, 45, 253, 1) 100%);
+	min-height: 100%;
+	background-position: center;
+	background-size: cover;
+}
+
+.button {
+	position: relative;
+	background-color: #5865F2;
+	border-radius: 2px;
+	border: none;
+	box-shadow: 0 2px 1px 0 rgba(0,0,0,0.2), 0 9px 10px 0 rgba(0,0,0,0.19);
+	color: #FFFFFF;
+	padding: 7px;
+	transition-duration: 0.4s;
+	text-decoration: none;
+	overflow: hidden;
+	cursor: pointer;
+}
+
+.button:after {
+	content: "load";
+	background: #f1f1f1;
+	display: block;
+	position: absolute;
+	padding-top: 300%;
+	padding-left: 350%;
+	margin-left: -20px !important;
+	margin-top: -120%;
+	opacity: 0;
+	transition: all 0.8s
+}
+
+.button:active:after {
+	padding: 0;
+	margin: 0;
+	opacity: 1;
+	transition: 0s
+}
+</style>
+<body>
+<div class="bgimg w3-display-container w3-animate-opacity w3-text-white">
+	<div class="w3-display-topleft w3-padding-large w3-xlarge"><strong>Vinn</strong> <i class="fab fa-dev"></i></div>
+	<div class="w3-display-topright w3-padding-large w3-small"><button class="button" style="background-color:#57F287;color:black;"><a href="/"><i class="fas fa-home"></i></a></button></div>
+	<div class="w3-display-middle">
+		<h1 class="w3-jumbo w3-animate-top">COOMING SOON</h1>
+		<p>Build your dream together with your favorite programming language</p>
+		<!--<hr class="w3-border-black" style="margin:auto;width:40%">-->
+		<p class="w3-large w3-animate-left">
+		    <button class="button"><i class="fab fa-discord"> Discord</i></button>
+			<button class="button"><i class="fab fa-github"> Github</i></button>
+			<button class="button"><i class="fab fa-blogger"> Blogger</i></button>
+		</p>
+		<!--<hr class="w3-border-black" style="margin:auto;width:40%">-->
+		<p class="w3-large w3-animate-left">
+			<button class="button"><i class="fab fa-instagram-square"> Instagram</i></button>
+			<button class="button"><i class="fab fa-twitter-square"> Twitter</i></button>
+		</p>
+		<!--<hr class="w3-border-black" style="margin:auto;width:40%">-->
+		<p class="w3-large w3-animate-right">
+			<button class="button"><i class="fab fa-youtube"> Youtube</i></button>
+		</p>
+	</div>
+	<footer class="w3-display-bottomleft w3-padding-large">Made by <a href="https://github.com/VinnDev" target="_blank"><i class="fab fa-github"> Vinn</i></a> & powered by ❤
+	</footer>
+</div>
+<noscript>
+	<strong
+	>Sorry, but this website doesn't work properly without JavaScript enabled. Please enable it to continue..
+	</strong>
+</noscript>
+</body>
 </html>

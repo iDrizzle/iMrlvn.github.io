@@ -1,2 +1,2 @@
-# devinstr.github.io
-My Website: https://devinstr.tech
+# vinndev.github.io
+My [GitHub Pages](https://vinndev.github.io)
